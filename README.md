@@ -38,15 +38,15 @@ Your tasks stay on your computer.
 
 | | |
 |---|---|
-| **Today, on one dial** | The day plan follows your working hours, breaks and meetings, and tells you when the day overflows. Move, swap or remove a block in one click; give free time a task. |
-| **Inbox** | Capture anything with <kbd>Ctrl</kbd> <kbd>K</kbd>. Mirei suggests where each thing goes and says why; you have the last word. |
+| **Today, on one dial** | The day plan follows your working hours, breaks and meetings, and tells you when the day overflows. One click moves, swaps or removes a block, and free time can take a task. |
+| **Inbox** | Capture anything with <kbd>Ctrl</kbd> <kbd>K</kbd>. Mirei suggests where each thing goes and says why. You have the last word. |
 | **Calendar** | Year, month and week. Drag a task to another day or hour. Google calendars show alongside, read-only, through their private iCal link. |
-| **One task window** | Every field is edited in place, subtasks beside it, files attached. <kbd>Ctrl</kbd> <kbd>Z</kbd> undoes the last twenty actions. |
-| **Reminders** | A card when a block starts; what you missed while Mirei was closed comes back as one card. |
+| **One task window** | Every field is edited where you read it. Subtasks open beside the task, and files can be attached. <kbd>Ctrl</kbd> <kbd>Z</kbd> undoes the last twenty actions. |
+| **Reminders** | A card tells you when a block starts. What you missed while Mirei was closed comes back as one card. |
 | **Your real pace** | Estimates are compared with the time measured, and the plan corrects its durations after five timed tasks. |
 | **Quiet by default** | One suggestion a day at most, never at night. |
-| **History and trends** | Every finished task is kept; the weekly recap fits in four numbers. |
-| **Sync between PCs** | Optional, with an account. When two PCs change the same task, Mirei merges it, or asks. |
+| **History and trends** | Every finished task is kept, and the weekly recap fits in four numbers. |
+| **Sync between PCs** | Optional, with an account. When two PCs change the same task, Mirei merges the changes, or asks you. |
 | **Ask Mirei** | An assistant beside your list, on a local model (Ollama) or an online provider. |
 
 <p align="center">
@@ -64,19 +64,19 @@ Windows 10 or 11, 64-bit.
 4. **Mirei is installed**. Keep **Open Mirei now** ticked, then **Finish**. Mirei is also in the Start menu.
 
 > [!NOTE]
-> **Why the warning?** Mirei is a new app, not yet signed with a paid certificate, so Windows does not recognise it yet and says so.
+> **Why the warning?** Mirei is a new app, not yet signed with a paid certificate, so Windows doesn’t recognise it yet and says so.
 
 The [website](https://princeraph.github.io/mirei-releases/#install) shows these steps as an animation.
 
 ## Updates
 
-Mirei updates itself. When a new version is downloaded, the **Update ready** pill appears at the top of the window: one click restarts Mirei on it; otherwise it installs when you quit. Choose the **Stable** or **Early** channel in Settings › Updates.
+Mirei updates itself. When a new version is downloaded, the **Update ready** pill appears at the top of the window: one click restarts Mirei on it. Otherwise it installs when you quit. Choose the **Stable** or **Early** channel in Settings › Updates.
 
 ## Privacy
 
-- **On your computer.** Tasks, history and settings are files in `%APPDATA%\Mirei`, backed up every day; the last seven backups are kept.
-- **A local assistant, if you want one.** With a local model, nothing leaves your computer. With an online provider, only a short summary is sent; Settings › Privacy shows exactly what.
-- **Sealed sync.** Sync is optional; what leaves is sealed with a 24-character key that only your devices know.
+- **On your computer.** Tasks, history and settings are files in `%APPDATA%\Mirei`, backed up every day. The last seven backups are kept.
+- **A local assistant, if you want one.** With a local model, nothing leaves your computer. With an online provider, only a short summary is sent, and Settings › Privacy shows it to you word for word.
+- **Sealed sync.** Sync is optional. What leaves is sealed with a 24-character key that only your devices know.
 - **Nothing loaded from the internet.** No font, script or image is fetched by the app.
 
 ## FAQ
@@ -102,9 +102,9 @@ This public repository holds Mirei’s installers ([Releases](https://github.com
 1. Téléchargez [`Mirei-Setup.exe`](https://github.com/princeraph/mirei-releases/releases/latest/download/Mirei-Setup.exe), puis ouvrez-le.
 2. Windows affiche **Windows a protégé votre ordinateur**. Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. **Installer Mirei** s’ouvre. Cliquez sur **Installer**. Aucun droit d’administrateur n’est demandé.
-4. **Mirei est installé**. Gardez **Ouvrir Mirei maintenant** coché, puis **Fermer**. Mirei est aussi dans le menu Démarrer.
+4. **Mirei est installée**. Gardez **Ouvrir Mirei maintenant** coché, puis **Fermer**. Mirei est aussi dans le menu Démarrer.
 
-Mirei est une application nouvelle, pas encore signée avec un certificat payant : Windows ne la connaît pas encore, et le dit.
+Mirei est une application nouvelle, pas encore signée avec un certificat payant. Windows ne la connaît pas encore, et le dit.
 
-Mirei se met à jour tout seul. Page complète, en français et en anglais : **https://princeraph.github.io/mirei-releases/**
+Mirei se met à jour toute seule. Page complète, en français et en anglais : **https://princeraph.github.io/mirei-releases/**
 
