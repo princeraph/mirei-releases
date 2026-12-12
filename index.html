@@ -76,7 +76,16 @@
   .pill.big { height: 52px; padding: 0 26px; font-size: 16px; }
   .pill svg { width: 18px; height: 18px; flex: none; }
   .nav .pill { height: 34px; padding: 0 14px; font-size: 13px; }
-  @media (max-width: 860px) { .links { display: none; } }
+  /* Phone: the section links move to a second row under the brand, never hidden (audit P3 n° 6). */
+  @media (max-width: 860px) {
+    html { scroll-padding-top: 116px; }
+    .nav .wrap { flex-wrap: wrap; height: auto; gap: 0 20px; padding-top: 12px; }
+    .nav .brand, .nav .lang, .nav .pill { margin-bottom: 4px; }
+    .links { order: 3; width: 100%; margin: 0; gap: 4px; justify-content: space-between; overflow-x: auto; scrollbar-width: none; }
+    .links::-webkit-scrollbar { display: none; }
+    .links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; white-space: nowrap; }
+  }
+  @media (max-width: 360px) { .nav .wrap { gap: 0 12px; } }
 
   /* Hero. */
   .hero { padding: clamp(72px, 12vh, 136px) 0 0; text-align: center; position: relative; }
